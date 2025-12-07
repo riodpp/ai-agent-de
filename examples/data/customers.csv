@@ -1,0 +1,21 @@
+id,name,email,age,signup_date,revenue,status
+1,John Doe,john@example.com,28,2024-01-15,1250.50,active
+2,Jane Smith,jane@example.com,34,2024-01-16,2340.00,active
+3,Bob Johnson,bob@example.com,,2024-01-17,890.25,active
+4,Alice Williams,alice@example.com,45,2024-01-18,,inactive
+5,Charlie Brown,charlie@example.com,29,2024-01-19,1567.80,active
+6,Diana Prince,diana@example.com,31,2024-01-20,3200.00,active
+7,John Doe,john@example.com,28,2024-01-15,1250.50,active
+8,Eve Anderson,eve@example.com,27,2024-01-21,null,active
+9,Frank Miller,frank@example.com,52,2024-01-22,4500.00,active
+10,Grace Lee,grace@example.com,38,2024-01-23,2100.75,active
+11,Henry Davis,henry@example.com,n/a,2024-01-24,1800.00,active
+12,Ivy Chen,ivy@example.com,26,2024-01-25,950.50,inactive
+13,Jack Wilson,jack@example.com,41,2024-01-26,2750.00,active
+14,Kate Moore,kate@example.com,33,2024-01-27,1650.25,active
+15,Leo Taylor,leo@example.com,29,2024-01-28,unknown,active
+16,Mia Jackson,mia@example.com,36,2024-01-29,3100.00,active
+17,Noah White,noah@example.com,44,2024-01-30,2890.50,active
+18,Olivia Harris,olivia@example.com,,2024-01-31,1975.00,active
+19,Paul Martin,paul@example.com,30,2024-02-01,2250.75,active
+20,Quinn Thompson,quinn@example.com,35,2024-02-02,1850.00,active
