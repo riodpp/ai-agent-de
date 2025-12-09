@@ -120,20 +120,26 @@ class DataQualityValidator:
     def _check_duplicates(self, df: pd.DataFrame) -> List[QualityIssue]:
         """Check for duplicate rows."""
         issues = []
-        duplicate_count = df.duplicated().sum()
+        
+        try:
+            duplicate_count = df.duplicated().sum()
 
-        if duplicate_count > 0:
-            duplicate_pct = (duplicate_count / len(df)) * 100
-            issues.append(
-                QualityIssue(
-                    severity="warning" if duplicate_pct < 10 else "critical",
-                    check_name="duplicate_rows",
-                    description=f"Found {duplicate_count} duplicate rows ({duplicate_pct:.2f}%)",
-                    affected_columns=list(df.columns),
-                    affected_rows=duplicate_count,
-                    details={"duplicate_percentage": duplicate_pct},
+            if duplicate_count > 0:
+                duplicate_pct = (duplicate_count / len(df)) * 100
+                issues.append(
+                    QualityIssue(
+                        severity="warning" if duplicate_pct < 10 else "critical",
+                        check_name="duplicate_rows",
+                        description=f"Found {duplicate_count} duplicate rows ({duplicate_pct:.2f}%)",
+                        affected_columns=list(df.columns),
+                        affected_rows=duplicate_count,
+                        details={"duplicate_percentage": duplicate_pct},
+                    )
                 )
-            )
+        except TypeError as e:
+            # Handle unhashable types (e.g., dicts in columns from nested JSON)
+            # Skip duplicate check for complex data structures
+            pass
 
         return issues
 

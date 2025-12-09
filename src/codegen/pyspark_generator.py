@@ -3,7 +3,7 @@
 import re
 from typing import Dict, List, Optional
 
-from langchain.prompts import ChatPromptTemplate
+from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 
 from src.config import config
